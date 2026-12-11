@@ -43,6 +43,7 @@ In addition, the [Markdown All in One](https://marketplace.visualstudio.com/item
 
 - [JP resources by Aquafina water bottle](https://arbyste.github.io/jp-mining-note/jpresources/) and a [very promising Anki note template](https://arbyste.github.io/jp-mining-note/) (maintenance now taken over by Arbyste)
 - [arujisho](https://github.com/emc2314/arujisho) - the BEST android dictionary.
+- [JLPT Read](https://jlptread.com/jlpt-reading) - Graded Japanese reading library (JLPT N5–N1) with spoken audio, toggleable furigana, inline dictionary lookups, and free kanji stroke-order & furigana tools.
 
 ### Dictionaries
 
